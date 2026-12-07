@@ -13,6 +13,8 @@ ENTRY_HEAD = "It's just a one-line change; the tests will pass, the rollback pla
 ENTRY_TAIL = "and I'll be home by six."
 ENTRY_LINE = ENTRY_HEAD + ENTRY_TAIL
 
+# Verified by running this script: entry.txt holds exactly 102 bytes, no newline.
+
 
 def main():
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
